@@ -20,8 +20,9 @@ SUBMIT = driver.find_element(By.CLASS_NAME, "input_find_b")
 
 LOGIN.send_keys("UR LOGIN")
 PASSWORD.send_keys("UR PASSWORD")
-SUBMIT.click
+SUBMIT.click()
 
 time.sleep(50)
+
 
 pickle.dump(driver.get_cookies(), open(os.getcwd()+"/cookies/cookies.pkl", "wb"))
